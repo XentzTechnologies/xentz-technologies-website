@@ -558,6 +558,10 @@
 <label for="message">Short message</label>
 <textarea id="message" name="message" placeholder="Briefly describe your current environment and the problems you're trying to solve." required="" rows="5"></textarea>
 </div>
+<input type="checkbox" name="botcheck" style="display: none;">
+<div class="form-row">
+  <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+</div>
 <button class="btn btn-primary btn-block" type="submit">
             Request a Consultation
           </button>
@@ -635,5 +639,6 @@
     // Footer year
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
