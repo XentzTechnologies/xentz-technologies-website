@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Backup &amp; Disaster Recovery Dallas | Cloud & Microsoft 365 Backup</title>
-  <meta name="description" content="Backup and disaster recovery services in Dallas–Fort Worth, including cloud backup, Microsoft 365 backup, restore testing, ransomware recovery, and continuity planning.">
+  <title>Backup & Disaster Recovery Dallas–Fort Worth | Xentz Technologies</title>
+  <meta name="description" content="Review backup coverage, retention and restore testing for your Dallas–Fort Worth business. Plan for downtime and identify which systems to recover first.">
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://xentztechnologies.com/backup-disaster-recovery-dallas/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Backup &amp; Disaster Recovery Dallas | Cloud & Microsoft 365 Backup" />
-  <meta property="og:description" content="Cloud backup, Microsoft 365 backup, restore testing, ransomware recovery, and disaster recovery planning for Dallas–Fort Worth businesses." />
+  <meta property="og:title" content="Backup & Disaster Recovery Dallas–Fort Worth | Xentz Technologies" />
+  <meta property="og:description" content="Review backup coverage, retention and restore testing for your Dallas–Fort Worth business. Plan for downtime and identify which systems to recover first." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xentztechnologies.com/backup-disaster-recovery-dallas/" />
 
@@ -22,13 +22,8 @@
   <link rel="stylesheet" href="/assets/styles.css">
 
   <!-- Google tag (gtag.js) -->
+  <script src="/assets/analytics.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CBYN44WXGQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CBYN44WXGQ');
-  </script>
 
   <!-- Favicon -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -43,17 +38,14 @@
     "@type": "Service",
     "@id": "https://xentztechnologies.com/backup-disaster-recovery-dallas/#service",
     "name": "Backup and Disaster Recovery",
-    "serviceType": "Backup, Disaster Recovery and Business Continuity",
+    "serviceType": "Backup and Disaster Recovery",
     "url": "https://xentztechnologies.com/backup-disaster-recovery-dallas/",
-    "description": "Backup and disaster recovery for small and mid-sized businesses in Dallas–Fort Worth, including cloud backup, Microsoft 365 backup, restore testing, ransomware-resistant copies, recovery planning, and business continuity.",
-    "areaServed": [
-      { "@type": "City", "name": "Dallas, TX" },
-      { "@type": "Country", "name": "United States" }
-    ],
+    "description": "Review backup coverage, retention and restore testing for your Dallas–Fort Worth business. Plan for downtime and identify which systems to recover first.",
+    "areaServed": [{"@type":"City","name":"Dallas, TX"},{"@type":"City","name":"Plano, TX"},{"@type":"City","name":"Frisco, TX"},{"@type":"City","name":"Allen, TX"},{"@type":"City","name":"McKinney, TX"},{"@type":"City","name":"Richardson, TX"},{"@type":"City","name":"Fort Worth, TX"}],
     "provider": {
       "@type": "Organization",
       "@id": "https://xentztechnologies.com/#organization",
-      "name": "Xentz Technologies",
+      "name": "Xentz Technologies LLC",
       "url": "https://xentztechnologies.com"
     }
   }
@@ -90,15 +82,15 @@
         "name": "How often should backups run?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on how much work you can afford to lose. If losing a day of data would be tolerable, nightly is fine. If losing an hour would be serious, you need more frequent snapshots. That decision drives the design and the cost."
+          "text": "Use your RPO to set the schedule. Check the time between usable recovery points and account for missed jobs."
         }
       },
       {
         "@type": "Question",
-        "name": "How do we know our backups actually work?",
+        "name": "How do we know backups actually work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "By restoring from them on a schedule and documenting the result. A backup job reporting success only proves the job ran, not that the data is recoverable. Untested backups fail at the worst possible moment, and this is the single most common gap we find."
+          "text": "By restoring from them on a schedule and documenting the result. A job reporting success only proves it ran, not that the data is recoverable."
         }
       },
       {
@@ -106,7 +98,7 @@
         "name": "Will backups protect us from ransomware?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Only if the backups themselves cannot be encrypted. Modern ransomware deliberately targets backup systems and network shares first. Immutable or offline copies are what make recovery possible rather than paying."
+          "text": "Protected copies can help you recover from ransomware. Check that you can access a clean version and restore it safely."
         }
       },
       {
@@ -114,15 +106,15 @@
         "name": "How long would recovery take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "That is a design decision, not a fixed number. Restoring a single deleted file takes minutes. Rebuilding a failed server from scratch can take a day or more unless you have planned for faster recovery. We help you decide what downtime is acceptable and build to that target."
+          "text": "Recovery depends on the data volume, available systems, dependencies and verification steps. A test restore helps you compare actual results with your RTO."
         }
       },
       {
         "@type": "Question",
-        "name": "Do we need this if we are fully cloud-based?",
+        "name": "Do we need this if we're fully cloud-based?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Cloud platforms protect against their own hardware failure, not against your staff deleting things, an attacker with valid credentials, or a departing employee wiping a shared drive. Those are the scenarios backup addresses."
+          "text": "Yes. Cloud platforms protect against their hardware failing — not against your staff deleting things, an attacker with valid credentials, or a departing employee wiping a shared drive."
         }
       }
     ]
@@ -158,7 +150,7 @@
           <a href="/#industries">Who We Serve</a>
           <a href="#contact">Contact</a>
           <a class="nav-phone" href="tel:+12149017882">‪(214) 901-7882‬</a>
-          <a class="btn btn-primary btn-small" href="#contact">Schedule a Free Consultation</a>
+          <a class="btn btn-primary btn-small" href="#contact">Contact Xentz</a>
         </div>
       </nav>
     </div>
@@ -170,10 +162,9 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="container">
         <p class="eyebrow"><a href="/">Home</a> &rsaquo; Backup &amp; Disaster Recovery</p>
-        <h1 id="hero-title">Backup &amp; Disaster Recovery in Dallas, TX</h1>
+        <h1 id="hero-title">Backup &amp; Disaster Recovery in Dallas–Fort Worth</h1>
         <p class="hero-subtitle">
-          Backup and disaster recovery for Dallas–Fort Worth businesses, including cloud backup, Microsoft 365
-          backup, restore testing, ransomware-resistant copies, and recovery planning built around how fast you need to recover.
+          Which files could you afford to lose, and which systems need to come back first? Start with backup coverage, retention and restore testing.
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#contact">Request a Backup Review</a>
@@ -189,21 +180,17 @@
         <div class="section-head left">
           <h2 id="intro-title">Almost everyone has backups. Far fewer have recovery.</h2>
           <p class="section-sub">
-            The two are not the same thing, and the difference only becomes visible at the exact moment it matters most.
+            A successful backup job tells you the job ran. A test restore shows whether you can open the recovered data and use it.
           </p>
         </div>
         <p>
-          When we assess a new environment, we usually find a backup system that reports success every night. Then we ask
-          when someone last restored from it. The answer is often that nobody has, or that it was tried once during
-          setup two years ago.
+          Imagine a nightly backup that skips a new database. The dashboard stays green, but the latest orders are missing when you restore.
         </p>
         <p>
-          That gap is where businesses lose everything. Backup jobs succeed while silently skipping a critical database.
-          Retention is set to seven days, so a problem discovered in week three has no clean copy to return to. The backup
-          drive sits on the same network the ransomware just encrypted. Every one of these looks fine on a dashboard.
+          A second risk is retention. If corruption goes unnoticed until every clean copy expires, even a successful restore can bring back damaged files.
         </p>
         <p>
-          Our work is making recovery something you have observed rather than something you assume.
+          Compare the systems your team relies on with the data included in each backup.
         </p>
       </div>
     </section>
@@ -212,7 +199,7 @@
     <section class="section section-alt" id="what-we-do" aria-labelledby="cover-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="cover-title">What we cover</h2>
+          <h2 id="cover-title">What to check in a backup review</h2>
           <p class="section-sub">
             Designed around what you can afford to lose and how long you can afford to be down.
           </p>
@@ -230,32 +217,28 @@
           <article class="service-card">
             <h3>Backup Restore Testing</h3>
             <p>
-              Scheduled test restores with documented results. This is the part almost everyone skips and the only thing
-              that turns a backup into a guarantee.
+              Restore a sample to a safe location, open the recovered files and check that the application can use them. Record the results and repeat after major changes.
             </p>
           </article>
 
           <article class="service-card">
             <h3>Ransomware-Resistant Backup</h3>
             <p>
-              Immutable or offline copies that an attacker with full network access cannot alter or delete. Without this,
-              your backups are just more files to encrypt.
+              Immutable storage prevents changes during a defined retention period. Offline copies and separate credentials can further reduce exposure to ransomware.
             </p>
           </article>
 
           <article class="service-card">
-            <h3>Microsoft 365 Backup</h3>
+            <h3>Backup coverage and retention</h3>
             <p>
-              Email, OneDrive, SharePoint, and Teams protected independently of Microsoft's retention windows — the gap
-              most businesses don't know they have.
+              Include shared documents, databases and application settings in the inventory. Check how far back you can recover each one.
             </p>
           </article>
 
           <article class="service-card">
             <h3>Disaster Recovery Planning</h3>
             <p>
-              A written plan naming who does what, in what order, with what credentials. Discovering that the only person
-              who knows the recovery process is unreachable is a common second disaster.
+              Identify who can authorize a restore, which systems depend on each other and how to access recovery credentials securely.
             </p>
           </article>
 
@@ -274,64 +257,52 @@
     <section class="section" aria-labelledby="backup-services-title">
       <div class="container">
         <div class="section-head left">
-          <h2 id="backup-services-title">Backup &amp; Disaster Recovery Services for Dallas–Fort Worth Businesses</h2>
+          <h2 id="backup-services-title">How to plan a restore</h2>
           <p class="section-sub">
-            Practical backup and recovery coverage for business files, servers, cloud platforms, and Microsoft 365 —
-            designed around recovery targets instead of generic defaults.
+            Start with the workflow that would stop your business if it went offline.
           </p>
         </div>
 
         <div class="grid-2">
           <article class="mini-card">
-            <h3>Data Backup Services in Dallas</h3>
+            <h3>Map the dependencies</h3>
             <p>
-              We help businesses identify what data matters most, how often it should be protected, how long copies
-              should be retained, and where those copies should live. Backup design is based on your actual tolerance
-              for data loss, not a one-size-fits-all schedule.
+              An order system may need a database, user accounts and a network connection before staff can process an order.
             </p>
           </article>
 
           <article class="mini-card">
-            <h3>Cloud Backup for Dallas Businesses</h3>
+            <h3>Separate recovery copies</h3>
             <p>
-              Cloud backup can add geographic separation and simplify recovery when local hardware fails or an office
-              becomes unavailable. We help design secure cloud backup workflows with retention, access controls, and
-              recovery procedures that fit your environment.
+              Check whether a compromised administrator account could delete every copy. Limit access and keep recovery credentials separate.
             </p>
           </article>
 
           <article class="mini-card">
-            <h3>Microsoft 365 Backup</h3>
+            <h3>Check shared files</h3>
             <p>
-              Microsoft 365 includes native retention and recovery features, but some businesses need an independent
-              recovery path for Exchange Online, OneDrive, SharePoint, and Teams. We help evaluate whether third-party
-              backup makes sense for your retention, compliance, and recovery requirements.
+              For shared documents, check ownership and version history. See <a href="/microsoft-365-support-dallas/">Microsoft 365 support</a> for native recovery options.
             </p>
           </article>
 
           <article class="mini-card">
             <h3>IT Disaster Recovery in Dallas</h3>
             <p>
-              Disaster recovery planning defines how critical systems are restored after hardware failure, ransomware,
-              accidental deletion, or a major outage. We document recovery order, dependencies, credentials, and target
-              recovery times so the process is clear before an emergency.
+              Set the recovery order by business impact. Test whether staff can sign in, open records and complete a transaction.
             </p>
           </article>
 
           <article class="mini-card">
             <h3>Ransomware Recovery &amp; Immutable Backups</h3>
             <p>
-              Backups only help during ransomware if attackers cannot encrypt or delete them too. We design recovery
-              strategies around protected copies, limited access, offline or immutable storage where appropriate, and
-              documented restore procedures.
+              Check retention locks, access logs and the availability of clean copies before choosing a restore point.
             </p>
           </article>
 
           <article class="mini-card">
             <h3>Backup Monitoring &amp; Restore Verification</h3>
             <p>
-              A successful backup job does not prove recovery will work. We review backup status, investigate failures,
-              perform scheduled test restores, and document results so recovery is based on evidence instead of hope.
+              Compare test results with your targets. Record what was missing, what slowed recovery and what needs another test.
             </p>
           </article>
         </div>
@@ -342,35 +313,29 @@
     <section class="section" aria-labelledby="questions-title">
       <div class="container">
         <div class="section-head left">
-          <h2 id="questions-title">Two questions decide everything</h2>
+          <h2 id="questions-title">Set recovery targets for each critical system</h2>
           <p class="section-sub">
-            Before any product discussion, backup design comes down to two numbers that only you can set.
+            Use two objectives to decide how often to back up data and how to test the recovery plan.
           </p>
         </div>
 
         <div class="grid-2">
           <article class="mini-card">
-            <h3>How much work can you afford to lose?</h3>
+            <h3>Recovery Point Objective (RPO)</h3>
             <p>
-              If backups run nightly and a server fails at 4pm, you lose the day. For some businesses that's an
-              inconvenience. For one processing transactions continuously, it's unacceptable. This number sets how often
-              backups run — and it's the main driver of cost.
+              RPO is the maximum amount of work you can afford to lose, measured in time. Compare it with the age of the latest usable backup.
             </p>
           </article>
           <article class="mini-card">
-            <h3>How long can you afford to be down?</h3>
+            <h3>Recovery Time Objective (RTO)</h3>
             <p>
-              Restoring a file takes minutes. Rebuilding a failed server from a backup can take a day or more. If you
-              need to be operational within hours, that requires a different design and a bigger budget. Deciding this
-              deliberately beats discovering it during an outage.
+              RTO is the target time to restore a business function after an interruption. Include the time to reconnect dependencies and verify that employees can work.
             </p>
           </article>
         </div>
 
         <p>
-          Most vendors skip these questions and sell you a product. The product then determines your recovery
-          capabilities by accident. We'd rather establish the targets first and build backward from them — including
-          telling you when your current setup already meets them and doesn't need replacing.
+          <strong>Illustrative scenario:</strong> A Fort Worth accounting office sets a four-hour RPO for its records and an eight-hour RTO for its accounting system. A test restore checks whether the recovered records are recent enough and staff can resume work within the target. These are example objectives.
         </p>
       </div>
     </section>
@@ -382,7 +347,7 @@
           <div class="section-head left">
             <h2 id="failures-title">How backups fail in practice</h2>
             <p class="section-sub">
-              Not theoretical. These are the patterns we find repeatedly in real environments.
+              Look for gaps between what your team expects and what a restore can recover.
             </p>
           </div>
           <p>
@@ -398,8 +363,7 @@
             with the same credentials, gets encrypted alongside everything else.
           </p>
           <p>
-            <strong>Nobody knows how to restore.</strong> The backup is fine. The recovery takes four days because the
-            process was never documented and the person who set it up left last year.
+            <strong>Nobody knows how to restore.</strong> The person who set up the backup has left and the team cannot find the recovery instructions.
           </p>
         </div>
 
@@ -438,8 +402,7 @@
           <article class="mini-card">
             <h3>How often should backups run?</h3>
             <p>
-              It depends on how much work you can afford to lose. Tolerable to lose a day? Nightly is fine. Losing an
-              hour would be serious? You need more frequent snapshots.
+              Use your RPO to set the schedule. Check the time between usable recovery points and account for missed jobs.
             </p>
           </article>
           <article class="mini-card">
@@ -452,15 +415,13 @@
           <article class="mini-card">
             <h3>Will backups protect us from ransomware?</h3>
             <p>
-              Only if the backups can't be encrypted too. Modern ransomware targets backup systems and network shares
-              first. Immutable or offline copies are what make recovery possible instead of paying.
+              Protected copies can help you recover from ransomware. Check that you can access a clean version and restore it safely.
             </p>
           </article>
           <article class="mini-card">
             <h3>How long would recovery take?</h3>
             <p>
-              That's a design decision, not a fixed number. A single file takes minutes; rebuilding a failed server can
-              take a day or more unless you've planned for faster recovery.
+              Recovery depends on the data volume, available systems, dependencies and verification steps. A test restore helps you compare actual results with your RTO.
             </p>
           </article>
           <article class="mini-card">
@@ -483,7 +444,7 @@
         <div class="grid-3">
           <article class="card compact">
             <h3><a href="/managed-it-services-dallas/">Managed IT Services</a></h3>
-            <p>Ongoing support and monitoring — including watching that backups actually complete.</p>
+            <p>Day-to-day IT support for the systems your team relies on.</p>
           </article>
           <article class="card compact">
             <h3><a href="/cybersecurity-services-dallas/">Cybersecurity &amp; Threat Protection</a></h3>
@@ -504,23 +465,22 @@
           <div class="section-head left">
             <h2 id="contact-title">Find out if your backups would hold</h2>
             <p class="section-sub">
-              Tell us what you're running today. We'll review what's protected, what isn't, and whether a restore would
-              actually work — including when the answer is that you're already in good shape.
+              Tell us which systems matter most, when you last tested a restore and what concerns you about your current backup coverage.
             </p>
           </div>
 
           <div class="contact-points">
             <div class="contact-point">
-              <strong>Gap-focused</strong>
-              <span>What isn't covered, in plain terms.</span>
+              <strong>Coverage</strong>
+              <span>Which systems are included?</span>
             </div>
             <div class="contact-point">
-              <strong>Tested, not assumed</strong>
-              <span>Restores we verify rather than take on faith.</span>
+              <strong>Retention</strong>
+              <span>How far back can you recover?</span>
             </div>
             <div class="contact-point">
-              <strong>Fast follow-up</strong>
-              <span>We respond within 1 business day.</span>
+              <strong>Restore testing</strong>
+              <span>What did the last test show?</span>
             </div>
           </div>
 
@@ -572,6 +532,7 @@
             <textarea id="message" name="message" rows="5" required placeholder="Servers, Microsoft 365, file shares, line-of-business applications — what matters most?"></textarea>
           </div>
 
+          <div class="h-captcha" data-captcha="true" data-theme="dark" data-expired-callback="onContactCaptchaExpired"></div>
           <button class="btn btn-primary btn-block" type="submit">Request a Backup Review</button>
 
           <p class="form-note">
@@ -623,23 +584,8 @@
     </div>
   </footer>
 
-  <script>
-    const toggle = document.querySelector('.nav-toggle');
-    const menu = document.getElementById('nav-menu');
-    toggle?.addEventListener('click', () => {
-      const expanded = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!expanded));
-      menu.classList.toggle('open');
-    });
-
-    menu?.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        toggle.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('open');
-      });
-    });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site-navigation.js"></script>
+  <script src="/assets/contact-captcha.js"></script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

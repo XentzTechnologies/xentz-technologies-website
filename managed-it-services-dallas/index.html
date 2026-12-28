@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Managed IT Services Dallas | Small Business IT Support</title>
-  <meta name="description" content="Managed IT services in Dallas–Fort Worth for small and mid-sized businesses, including help desk support, monitoring, patching, onboarding, Microsoft 365, and device management.">
+  <meta name="description" content="Managed IT services in Dallas–Fort Worth for small and mid-sized businesses, including help desk support, patching, onboarding, Microsoft 365 and device management.">
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://xentztechnologies.com/managed-it-services-dallas/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Managed IT Services Dallas | Small Business IT Support" />
-  <meta property="og:description" content="Small business IT support, proactive monitoring, patching, onboarding, Microsoft 365, and device management for Dallas–Fort Worth businesses." />
+  <meta property="og:description" content="Managed IT services in Dallas–Fort Worth for small and mid-sized businesses, including help desk support, patching, onboarding, Microsoft 365 and device management." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xentztechnologies.com/managed-it-services-dallas/" />
 
@@ -22,13 +22,8 @@
   <link rel="stylesheet" href="/assets/styles.css">
 
   <!-- Google tag (gtag.js) -->
+  <script src="/assets/analytics.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CBYN44WXGQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CBYN44WXGQ');
-  </script>
 
   <!-- Favicon -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -43,17 +38,14 @@
     "@type": "Service",
     "@id": "https://xentztechnologies.com/managed-it-services-dallas/#service",
     "name": "Managed IT Services",
-    "serviceType": "Managed IT Services and Small Business IT Support",
+    "serviceType": "Managed IT Services",
     "url": "https://xentztechnologies.com/managed-it-services-dallas/",
-    "description": "Managed IT services and small business IT support for Dallas–Fort Worth organizations, including help desk support, patching, proactive monitoring, device management, user onboarding and offboarding, Microsoft 365 support, and vendor coordination.",
-    "areaServed": [
-      { "@type": "City", "name": "Dallas, TX" },
-      { "@type": "Country", "name": "United States" }
-    ],
+    "description": "Managed IT services in Dallas–Fort Worth for small and mid-sized businesses, including help desk support, patching, onboarding, Microsoft 365 and device management.",
+    "areaServed": [{"@type":"City","name":"Dallas, TX"},{"@type":"City","name":"Plano, TX"},{"@type":"City","name":"Frisco, TX"},{"@type":"City","name":"Allen, TX"},{"@type":"City","name":"McKinney, TX"},{"@type":"City","name":"Richardson, TX"},{"@type":"City","name":"Fort Worth, TX"}],
     "provider": {
       "@type": "Organization",
       "@id": "https://xentztechnologies.com/#organization",
-      "name": "Xentz Technologies",
+      "name": "Xentz Technologies LLC",
       "url": "https://xentztechnologies.com"
     }
   }
@@ -73,52 +65,60 @@
 
   <!-- JSON-LD (FAQ) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How is managed IT priced?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Managed IT is billed as a flat monthly fee based on the number of users and devices we support. Support requests are included, so a bad month for your systems is not a surprise invoice."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do we need to replace our current IT person?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. We often work alongside an internal IT generalist, taking on patching, monitoring, and after-hours coverage so they can focus on projects and internal priorities."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How long does onboarding take?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Most environments under 50 users are fully documented and under management within two to three weeks. You have working support from day one; the remaining time is discovery and standardization."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you support remote and hybrid teams?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Device management and support are delivered remotely, so staff outside Dallas–Fort Worth get the same coverage as staff in the office."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are we locked into a long contract?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Agreements are month-to-month after an initial term. Documentation we build during onboarding belongs to you and goes with you if you leave."
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should we discuss before requesting support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "List the devices and applications you depend on, the problems that recur and who handles them today."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to replace our current IT person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An internal IT contact can help identify which tasks need outside support and which should stay with your team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What affects onboarding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The number of devices, available documentation, account access and existing vendor arrangements all affect onboarding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does Xentz serve businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve Dallas, Plano, Frisco, Allen, McKinney, Richardson and Fort Worth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can we prepare for a support request?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Note when the issue began, who is affected and any error messages. Leave passwords and confidential data out of your inquiry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who provides 24/7 endpoint monitoring?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Managed EDR powered by Huntress, with 24/7 monitoring by the Huntress SOC. Ask about coverage for your devices."
+      }
+    }
+  ]
+}
   </script>
 </head>
 
@@ -150,7 +150,7 @@
           <a href="/#industries">Who We Serve</a>
           <a href="#contact">Contact</a>
           <a class="nav-phone" href="tel:+12149017882">‪(214) 901-7882‬</a>
-          <a class="btn btn-primary btn-small" href="#contact">Schedule a Free Consultation</a>
+          <a class="btn btn-primary btn-small" href="#contact">Contact Xentz</a>
         </div>
       </nav>
     </div>
@@ -165,10 +165,10 @@
         <h1 id="hero-title">Managed IT Services in Dallas, TX</h1>
         <p class="hero-subtitle">
           Managed IT services and small business IT support for Dallas–Fort Worth organizations — including help desk,
-          proactive monitoring, patching, device management, onboarding, Microsoft 365 support, and ongoing IT administration.
+          patching, device management, onboarding, Microsoft 365 support and day-to-day IT administration.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#contact">Schedule a Free Consultation</a>
+          <a class="btn btn-primary" href="#contact">Contact Xentz</a>
           <a class="btn btn-secondary" href="#whats-included">See What's Included</a>
         </div>
       </div>
@@ -187,13 +187,10 @@
           </p>
         </div>
         <p>
-          Managed IT replaces that arrangement with something predictable. We take responsibility for your workstations,
-          servers, and users: keeping them patched, monitored, documented, and supported. Your team gets a real place to
-          send problems, and you get an environment that generates fewer of them over time.
+          Managed IT gives your team a place to raise recurring issues and a way to keep track of accounts, devices and updates.
         </p>
         <p>
-          We work with businesses across Dallas–Fort Worth and support remote staff nationwide. Most of our clients run
-          between 10 and 100 users, with no dedicated IT department or a single internal generalist who needs backup.
+          Xentz Technologies serves businesses across Dallas–Fort Worth.
         </p>
       </div>
     </section>
@@ -204,7 +201,7 @@
         <div class="section-head">
           <h2 id="included-title">What managed IT covers</h2>
           <p class="section-sub">
-            Everything below is part of the monthly fee. No per-ticket billing, no charge for asking a question.
+            Start with the tasks that take time away from your team.
           </p>
         </div>
 
@@ -234,27 +231,23 @@
           </article>
 
           <article class="service-card">
-            <h3>Proactive IT Monitoring</h3>
+            <h3>Device health</h3>
             <p>
-              Alerting on failing drives, exhausted disk space, offline backups, and services that stopped running — the
-              warnings that precede an outage by days if anyone is watching for them.
+              Check available disk space, drive health and service errors when a workstation slows down or stops responding.
             </p>
           </article>
 
           <article class="service-card">
             <h3>User Onboarding &amp; Offboarding</h3>
             <p>
-              A documented process for granting and revoking access. Departing employees lose access on their last day,
-              not whenever someone remembers to check.
+              Identify which accounts and shared files an employee needs. Review access and file ownership when staff leave.
             </p>
           </article>
 
           <article class="service-card">
-            <h3>Documentation, Vendors &amp; Reporting</h3>
+            <h3>Vendor coordination</h3>
             <p>
-              A written record of how your environment is built — network layout, accounts, licenses, vendors, and
-              renewal details — plus coordination with internet, software, copier, telecom, and other technology providers
-              when an issue crosses vendor boundaries.
+              When an issue involves several providers, identify who controls the affected service and what changed before the problem started.
             </p>
           </article>
         </div>
@@ -268,7 +261,7 @@
           <h2 id="small-business-it-title">Small Business IT Support in Dallas–Fort Worth</h2>
           <p class="section-sub">
             Ongoing support for the everyday technology work that growing businesses need handled consistently —
-            from employee access and Microsoft 365 to devices, vendors, monitoring, and troubleshooting.
+            from employee access and Microsoft 365 to devices, vendors and troubleshooting.
           </p>
         </div>
 
@@ -286,16 +279,14 @@
             <h3>Microsoft 365 &amp; User Administration</h3>
             <p>
               We help with Microsoft 365 user administration, licensing, password and access issues, Teams, OneDrive,
-              and common day-to-day account needs. More complex Microsoft 365 migrations and security work can be handled
-              through our dedicated Microsoft 365 support service.
+              and common day-to-day account needs. See our <a href="/microsoft-365-support-dallas/">Microsoft 365 support page</a> for file recovery and access guidance.
             </p>
           </article>
 
           <article class="mini-card">
-            <h3>Proactive Monitoring &amp; Maintenance</h3>
+            <h3>Device maintenance</h3>
             <p>
-              Monitoring, patching, backup alerts, device health, and service checks help catch problems before users
-              discover them first. The goal is fewer interruptions and a more predictable environment over time.
+              Check update status and device health when employees report recurring problems.
             </p>
           </article>
 
@@ -316,8 +307,7 @@
         <div class="section-head left">
           <h2 id="process-title">How onboarding works</h2>
           <p class="section-sub">
-            You have working support from day one. The rest is discovery — and it's the part that determines whether the
-            next two years are quiet or chaotic.
+            Start by identifying the systems people use, who manages access and what keeps interrupting work.
           </p>
         </div>
 
@@ -325,29 +315,25 @@
           <article class="mini-card">
             <h3>1. Assessment</h3>
             <p>
-              We inventory what you actually have: devices, servers, accounts, licenses, backups, network equipment, and
-              vendor relationships. Most businesses are surprised by at least one thing here.
+              List devices, accounts, licenses, network equipment and vendor contacts.
             </p>
           </article>
           <article class="mini-card">
             <h3>2. Stabilization</h3>
             <p>
-              We fix what's actively broken or dangerous first — unpatched systems, backups that haven't run in months,
-              shared admin passwords, accounts belonging to people who left.
+              Identify urgent issues such as unpatched systems, shared administrator passwords and former employee accounts.
             </p>
           </article>
           <article class="mini-card">
             <h3>3. Standardization</h3>
             <p>
-              We bring devices onto a consistent configuration and security baseline, so future problems are predictable
-              and future fixes apply everywhere at once.
+              Check which devices need consistent settings and security updates.
             </p>
           </article>
           <article class="mini-card">
             <h3>4. Ongoing management</h3>
             <p>
-              Monitoring, patching, and support run continuously. We review the environment with you on a regular
-              schedule and flag what should be planned and budgeted before it becomes urgent.
+              Review changes in staffing, equipment and applications to keep support priorities current.
             </p>
           </article>
         </div>
@@ -365,8 +351,7 @@
             </p>
           </div>
           <p>
-            If you need a single project done — a server migration, an office move, a Microsoft 365 tenant cleanup — that's
-            project work, not managed IT. We'll quote it as a project.
+            A one-time project such as an office move has different requirements from everyday support.
           </p>
           <p>
             If you have a functioning internal IT team with capacity, you likely need specific gaps filled rather than
@@ -374,7 +359,7 @@
             agreement yet.
           </p>
           <p>
-            We'd rather tell you that in the first conversation than six months into a contract.
+            Start with the recurring problems your team needs help solving.
           </p>
         </div>
 
@@ -383,7 +368,7 @@
           <ul class="checklist">
             <li>IT problems interrupt someone whose actual job is something else</li>
             <li>Nobody can say with confidence when backups last ran successfully</li>
-            <li>You're hiring, and setting up new staff takes days rather than an hour</li>
+            <li>New employees are waiting for access to essential tools</li>
             <li>You handle client or patient data and can't describe your controls</li>
             <li>A former employee's account status is genuinely unclear</li>
           </ul>
@@ -401,45 +386,39 @@
 
         <div class="grid-2">
           <article class="mini-card">
-            <h3>How is managed IT priced?</h3>
+            <h3>What should we discuss before requesting support?</h3>
             <p>
-              A flat monthly fee based on the number of users and devices we support. Support requests are included, so
-              a bad month for your systems isn't a surprise invoice.
+              List the devices and applications you depend on, the problems that recur and who handles them today.
             </p>
           </article>
           <article class="mini-card">
             <h3>Do we need to replace our current IT person?</h3>
             <p>
-              No. We often work alongside an internal generalist, taking on patching, monitoring, and after-hours
-              coverage so they can focus on projects and internal priorities.
+              An internal IT contact can help identify which tasks need outside support and which should stay with your team.
             </p>
           </article>
           <article class="mini-card">
-            <h3>How long does onboarding take?</h3>
+            <h3>What affects onboarding?</h3>
             <p>
-              Most environments under 50 users are documented and under management within two to three weeks. Support
-              works from day one; the rest is discovery and standardization.
+              The number of devices, available documentation, account access and existing vendor arrangements all affect onboarding.
             </p>
           </article>
           <article class="mini-card">
-            <h3>Do you support remote and hybrid teams?</h3>
+            <h3>Where does Xentz serve businesses?</h3>
             <p>
-              Yes. Device management and support are delivered remotely, so staff outside Dallas–Fort Worth get the same
-              coverage as staff in the office.
+              We serve Dallas, Plano, Frisco, Allen, McKinney, Richardson and Fort Worth.
             </p>
           </article>
           <article class="mini-card">
-            <h3>Are we locked into a long contract?</h3>
+            <h3>How can we prepare for a support request?</h3>
             <p>
-              Agreements are month-to-month after an initial term. The documentation we build during onboarding belongs
-              to you and goes with you if you leave.
+              Note when the issue began, who is affected and any error messages. Leave passwords and confidential data out of your inquiry.
             </p>
           </article>
           <article class="mini-card">
-            <h3>What if something breaks after hours?</h3>
+            <h3>Who provides 24/7 endpoint monitoring?</h3>
             <p>
-              Monitoring and alerting run continuously. Reach out about your specific after-hours needs and we'll be
-              direct about what our coverage does and doesn't include.
+              Managed EDR powered by Huntress, with 24/7 monitoring by the Huntress SOC. Ask about coverage for your devices.
             </p>
           </article>
         </div>
@@ -459,7 +438,7 @@
           </article>
           <article class="card compact">
             <h3><a href="/backup-disaster-recovery-dallas/">Backup &amp; Disaster Recovery</a></h3>
-            <p>Restore-tested backups and recovery planning for outages, ransomware, and ordinary accidents.</p>
+            <p>Plan for outages, ransomware and accidental deletion.</p>
           </article>
           <article class="card compact">
             <h3><a href="/microsoft-365-support-dallas/">Cloud &amp; Microsoft 365</a></h3>
@@ -483,16 +462,16 @@
 
           <div class="contact-points">
             <div class="contact-point">
-              <strong>Free assessment</strong>
-              <span>We review your current setup before quoting anything.</span>
+              <strong>Current setup</strong>
+              <span>Who handles IT today?</span>
             </div>
             <div class="contact-point">
               <strong>Plain language</strong>
               <span>Options explained without jargon or pressure.</span>
             </div>
             <div class="contact-point">
-              <strong>Fast follow-up</strong>
-              <span>We respond within 1 business day.</span>
+              <strong>Recurring issues</strong>
+              <span>What interrupts work most often?</span>
             </div>
           </div>
 
@@ -545,6 +524,7 @@
             <textarea id="message" name="message" rows="5" required placeholder="How is IT handled today, and what keeps going wrong?"></textarea>
           </div>
 
+          <div class="h-captcha" data-captcha="true" data-theme="dark" data-expired-callback="onContactCaptchaExpired"></div>
           <button class="btn btn-primary btn-block" type="submit">Request a Consultation</button>
 
           <p class="form-note">
@@ -597,23 +577,8 @@
     </div>
   </footer>
 
-  <script>
-    const toggle = document.querySelector('.nav-toggle');
-    const menu = document.getElementById('nav-menu');
-    toggle?.addEventListener('click', () => {
-      const expanded = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!expanded));
-      menu.classList.toggle('open');
-    });
-
-    menu?.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        toggle.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('open');
-      });
-    });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site-navigation.js"></script>
+  <script src="/assets/contact-captcha.js"></script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

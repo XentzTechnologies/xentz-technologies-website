@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Microsoft 365 Support Dallas | Teams, OneDrive & Migration</title>
-  <meta name="description" content="Microsoft 365 support in Dallas–Fort Worth for Teams, OneDrive, SharePoint, migrations, Entra ID, MFA, Intune, security, and licensing.">
+  <title>Microsoft 365 Support Dallas | OneDrive & SharePoint Help</title>
+  <meta name="description" content="Get Microsoft 365 support in Dallas–Fort Worth for OneDrive sync issues, missing files, SharePoint permissions and secure access with Entra ID.">
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://xentztechnologies.com/microsoft-365-support-dallas/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Microsoft 365 Support Dallas | Teams, OneDrive & Migration" />
-  <meta property="og:description" content="Microsoft 365 support for Teams, OneDrive, SharePoint, migrations, Entra ID, MFA, Intune, security, and licensing." />
+  <meta property="og:title" content="Microsoft 365 Support Dallas | OneDrive & SharePoint Help" />
+  <meta property="og:description" content="Get Microsoft 365 support in Dallas–Fort Worth for OneDrive sync issues, missing files, SharePoint permissions and secure access with Entra ID." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xentztechnologies.com/microsoft-365-support-dallas/" />
 
@@ -22,13 +22,8 @@
   <link rel="stylesheet" href="/assets/styles.css">
 
   <!-- Google tag (gtag.js) -->
+  <script src="/assets/analytics.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CBYN44WXGQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CBYN44WXGQ');
-  </script>
 
   <!-- Favicon -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -43,17 +38,14 @@
     "@type": "Service",
     "@id": "https://xentztechnologies.com/microsoft-365-support-dallas/#service",
     "name": "Microsoft 365 Support",
-    "serviceType": "Microsoft 365 Support, Migration, Security and Administration",
+    "serviceType": "Microsoft 365 Support and Administration",
     "url": "https://xentztechnologies.com/microsoft-365-support-dallas/",
-    "description": "Microsoft 365 support for small and mid-sized businesses in Dallas–Fort Worth, including Teams, OneDrive, SharePoint, migration, Entra ID, MFA, Intune, security hardening, and licensing review.",
-    "areaServed": [
-      { "@type": "City", "name": "Dallas, TX" },
-      { "@type": "Country", "name": "United States" }
-    ],
+    "description": "Get Microsoft 365 support in Dallas–Fort Worth for OneDrive sync issues, missing files, SharePoint permissions and secure access with Entra ID.",
+    "areaServed": [{"@type":"City","name":"Dallas, TX"},{"@type":"City","name":"Plano, TX"},{"@type":"City","name":"Frisco, TX"},{"@type":"City","name":"Allen, TX"},{"@type":"City","name":"McKinney, TX"},{"@type":"City","name":"Richardson, TX"},{"@type":"City","name":"Fort Worth, TX"}],
     "provider": {
       "@type": "Organization",
       "@id": "https://xentztechnologies.com/#organization",
-      "name": "Xentz Technologies",
+      "name": "Xentz Technologies LLC",
       "url": "https://xentztechnologies.com"
     }
   }
@@ -79,26 +71,26 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Which Microsoft 365 licence do we need?",
+        "name": "Which licence do we need?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on what you actually use rather than what looks most complete. Business Standard covers most small teams. Business Premium adds device management and security features that matter once you have staff outside the office or handle sensitive data. We review your current assignments first, because most businesses are paying for licences nobody is using."
+          "text": "Depends on what you use, not what looks most complete. Business Standard suits most small teams; Business Premium adds device management and security worth having once staff work outside the office. We review current assignments first — most businesses pay for licences nobody uses."
         }
       },
       {
         "@type": "Question",
-        "name": "How long does a migration take?",
+        "name": "What should we plan before a migration?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For a business under 50 users moving from another email platform, expect two to four weeks including planning, a test migration, and cutover. The actual mail move often happens over a weekend. Most of the time is preparation, which is what keeps the cutover uneventful."
+          "text": "Inventory mailboxes, calendars, files and permissions. Identify dependencies, test a small sample and agree on how to verify the results before switching systems."
         }
       },
       {
         "@type": "Question",
-        "name": "Will we lose email during the move?",
+        "name": "How can we check that mail transferred?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A properly planned migration does not lose mail. Data is copied ahead of cutover and synchronised again before the switch, so nothing is deleted from the source until you have confirmed everything arrived."
+          "text": "Compare source and destination mailbox counts, check sample messages and investigate exceptions. Keep a recovery option available until the results are verified."
         }
       },
       {
@@ -106,7 +98,7 @@
         "name": "Is Microsoft 365 secure by default?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It is secure enough to be usable, not secure enough to leave alone. Default tenants often permit legacy authentication, allow any user to share files externally, and have no conditional access rules. These are configuration choices, not product flaws, and they are where most M365 compromises begin."
+          "text": "Microsoft 365 tenants created after October 2019 have security defaults enabled by default. When enabled, these defaults block legacy authentication. Check your tenant’s current settings and sign-in activity. If you use Conditional Access, verify which policies block legacy sign-ins."
         }
       },
       {
@@ -114,15 +106,15 @@
         "name": "Does Microsoft back up our data?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Microsoft replicates data for their own resilience and keeps deleted items for a limited retention window, but that is not a backup. If something is deleted or encrypted and nobody notices before retention expires, it is gone."
+          "text": "Microsoft 365 includes native retention and recovery features, but those are not the same as an independent backup strategy. Depending on your retention, compliance, and recovery requirements, a separate backup for Exchange Online, OneDrive, SharePoint, and Teams may provide an additional recovery path."
         }
       },
       {
         "@type": "Question",
-        "name": "Can you help with Teams and SharePoint structure?",
+        "name": "Where should a team store shared documents?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, and it is worth doing early. Teams and SharePoint sprawl quickly when anyone can create sites, producing duplicate document locations and files shared more widely than intended. Retrofitting structure later is far more work than establishing it up front."
+          "text": "A SharePoint library gives the team a shared location. Assign owners and use groups to manage access as people join or leave."
         }
       }
     ]
@@ -158,7 +150,7 @@
           <a href="/#industries">Who We Serve</a>
           <a href="#contact">Contact</a>
           <a class="nav-phone" href="tel:+12149017882">‪(214) 901-7882‬</a>
-          <a class="btn btn-primary btn-small" href="#contact">Schedule a Free Consultation</a>
+          <a class="btn btn-primary btn-small" href="#contact">Contact Xentz</a>
         </div>
       </nav>
     </div>
@@ -172,11 +164,10 @@
         <p class="eyebrow"><a href="/">Home</a> &rsaquo; Microsoft 365 Support</p>
         <h1 id="hero-title">Microsoft 365 Support in Dallas, TX</h1>
         <p class="hero-subtitle">
-          Microsoft 365 support for Teams, OneDrive, SharePoint, migrations, Entra ID, Intune, and security —
-          configured deliberately rather than left on defaults, and licensed for what your team actually uses.
+          Get help with OneDrive sync problems, missing files, SharePoint permissions and Microsoft 365 sign-ins across Dallas–Fort Worth.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#contact">Request a Tenant Review</a>
+          <a class="btn btn-primary" href="#contact">Request a Microsoft 365 Assessment</a>
           <a class="btn btn-secondary" href="#what-we-do">What We Cover</a>
         </div>
       </div>
@@ -187,21 +178,16 @@
     <section class="section" aria-labelledby="intro-title">
       <div class="container">
         <div class="section-head left">
-          <h2 id="intro-title">Almost nobody configures it. They just start using it.</h2>
+          <h2 id="intro-title">OneDrive support in Dallas for missing files and sync errors</h2>
           <p class="section-sub">
-            Microsoft 365 is easy to buy and easy to start using, which is exactly why so many tenants end up in the same
-            state: functional, undocumented, and quietly insecure.
+            Start by opening OneDrive in a browser with your work account. If the file is there but missing on your computer, check the sync status, account and available disk space before making changes.
           </p>
         </div>
         <p>
-          The typical pattern is that someone set it up years ago, licences were added as people joined, and nobody
-          removed them as people left. External sharing is wide open because a client needed a file once. Legacy
-          authentication is still enabled because an old scanner needed it in 2021. Nobody knows who has global admin.
+          If the file is missing online, check the recycle bin and the original SharePoint library. For an overwritten document, look for an earlier version in version history. Recovery depends on the available versions and retention settings.
         </p>
         <p>
-          None of this shows up as a problem until it does — a compromised mailbox forwarding invoices to an attacker, a
-          SharePoint site shared with the whole internet, or an audit asking questions nobody can answer. Our work is
-          getting the tenant into a state you could explain to a client, an auditor, or an insurer.
+          If a colleague can open the file but you cannot, check the sharing link and your access to the site. A permissions issue can look like a missing document.
         </p>
       </div>
     </section>
@@ -212,32 +198,29 @@
         <div class="section-head">
           <h2 id="cover-title">What we cover</h2>
           <p class="section-sub">
-            Setup, migration, and the ongoing configuration work that keeps a tenant from drifting.
+            Start with the problem your team needs to solve.
           </p>
         </div>
 
         <div class="grid-3">
           <article class="service-card">
-            <h3>Microsoft 365 Migration Services</h3>
+            <h3>OneDrive storage and sync</h3>
             <p>
-              Moving from Google Workspace, an on-premises Exchange server, or a hosted mail provider — planned, tested,
-              and cut over with mail, calendars, and contacts intact.
+              Check whether the account has reached its storage limit. Files On-Demand can free local disk space while keeping files online. It does not reduce your cloud storage usage.
             </p>
           </article>
 
           <article class="service-card">
             <h3>Entra ID, MFA &amp; Conditional Access</h3>
             <p>
-              MFA enforced, conditional access rules that reflect how your team actually works, admin roles limited to
-              who needs them, and legacy authentication turned off.
+              Check which accounts require MFA, how sign-ins are restricted and who needs administrator access.
             </p>
           </article>
 
           <article class="service-card">
             <h3>Email security</h3>
             <p>
-              Anti-phishing and anti-spoofing policies, SPF, DKIM, and DMARC configured so your domain can't be
-              impersonated, and external sender warnings your staff will actually notice.
+              Review suspicious forwarding rules and check how SPF, DKIM and DMARC help reduce domain spoofing.
             </p>
           </article>
 
@@ -252,8 +235,7 @@
           <article class="service-card">
             <h3>Microsoft Intune Device Management</h3>
             <p>
-              Company data protected on the devices that access it, including staff phones. Available on Business Premium
-              and useful the moment you have people working outside the office.
+              Device policies can limit access to company data. Available controls depend on licensing and device enrollment.
             </p>
           </article>
 
@@ -274,8 +256,7 @@
         <div class="section-head left">
           <h2 id="m365-support-title">Microsoft 365 Support for Dallas–Fort Worth Businesses</h2>
           <p class="section-sub">
-            Practical support for the Microsoft 365 tools your team uses every day — from migration and identity
-            to Teams, OneDrive, SharePoint, devices, and security.
+            Make it easier for employees to find the right files and keep access current as roles change.
           </p>
         </div>
 
@@ -292,18 +273,14 @@
           <article class="mini-card">
             <h3>OneDrive &amp; SharePoint Support</h3>
             <p>
-              OneDrive and SharePoint work best when file ownership, sharing, permissions, and retention are planned.
-              We help organize document storage, reduce oversharing, troubleshoot sync and access problems, and create
-              a clearer structure for business files across Microsoft 365.
+              Use SharePoint libraries for shared team documents. Identify who owns each library and which groups can edit it. For external sharing, choose named recipients and limit access to what they need.
             </p>
           </article>
 
           <article class="mini-card">
-            <h3>Office 365 &amp; Microsoft 365 Migration</h3>
+            <h3>Employee onboarding and offboarding</h3>
             <p>
-              Moving from Google Workspace, on-premises Exchange, or another hosted platform requires more than copying
-              mailboxes. We plan identities, DNS, email, calendars, contacts, files, testing, and cutover so users can
-              move with minimal disruption.
+              Give new employees access through the groups their roles require. When someone leaves, review sign-in access and transfer ownership of business files before removing the account.
             </p>
           </article>
 
@@ -328,9 +305,7 @@
           <article class="mini-card">
             <h3>Microsoft 365 Security Hardening</h3>
             <p>
-              We review tenant settings that commonly create risk, including admin roles, external sharing, email
-              protection, MFA coverage, Conditional Access, legacy authentication, and device access. Recommendations
-              are documented and prioritized so you know what matters first.
+              Check administrator roles, sharing settings, mailbox rules, MFA coverage and device access. See how these controls fit into <a href="/cybersecurity-services-dallas/">endpoint and identity security</a>.
             </p>
           </article>
         </div>
@@ -341,26 +316,23 @@
     <section class="section" aria-labelledby="defaults-title">
       <div class="container">
         <div class="section-head left">
-          <h2 id="defaults-title">What the defaults leave open</h2>
+          <h2 id="defaults-title">Which Microsoft 365 settings should you check?</h2>
           <p class="section-sub">
-            Microsoft ships M365 configured for adoption, not for your risk profile. These are the settings we most often
-            find untouched.
+            Review the policies that apply to your tenant and individual sites.
           </p>
         </div>
 
         <div class="grid-2">
           <article class="mini-card">
-            <h3>Anyone can share with anyone</h3>
+            <h3>External sharing permissions</h3>
             <p>
-              By default users can share files and folders with any external address, including anonymous links. Useful
-              on day one, harder to justify once client data lives in SharePoint.
+              Sharing options depend on organization and site policies. Check whether anonymous links are allowed and who can invite guests.
             </p>
           </article>
           <article class="mini-card">
-            <h3>Legacy authentication still enabled</h3>
+            <h3>Legacy authentication</h3>
             <p>
-              Older protocols that bypass MFA entirely. If they're on, your MFA has a documented way around it — and
-              attackers know exactly where to look.
+              Older authentication protocols can bypass MFA. Check sign-in logs and verify that security defaults or Conditional Access policies block legacy sign-ins.
             </p>
           </article>
           <article class="mini-card">
@@ -380,8 +352,7 @@
         </div>
 
         <p>
-          None of these are flaws in Microsoft 365. They're configuration decisions that default to convenience, and
-          nobody was assigned to revisit them. That's the work.
+          Revisit access when employees change roles, teams share new libraries or devices are replaced.
         </p>
       </div>
     </section>
@@ -391,7 +362,7 @@
       <div class="container why-grid">
         <div>
           <div class="section-head left">
-            <h2 id="backup-title">The gap most businesses don't know about</h2>
+            <h2 id="backup-title">How long can you recover a file?</h2>
             <p class="section-sub">
               Worth stating plainly because the assumption is so widespread.
             </p>
@@ -407,8 +378,7 @@
             365 backup can provide another recovery path for email, OneDrive, SharePoint, and Teams data.
           </p>
           <p>
-            We cover this under <a href="/backup-disaster-recovery-dallas/">backup and disaster recovery</a>, but it's
-            worth raising here because so many businesses believe they're already covered.
+            See <a href="/backup-disaster-recovery-dallas/">backup and disaster recovery planning</a> for questions about retention and restore testing.
           </p>
         </div>
 
@@ -420,9 +390,9 @@
             <li>Licence count doesn't match headcount</li>
             <li>Teams and SharePoint sites were created ad hoc by anyone</li>
             <li>Your M365 data has no backup outside Microsoft</li>
-            <li>You're moving from Google Workspace or on-premises Exchange</li>
+            <li>Shared files still belong to a former employee</li>
           </ul>
-          <a class="btn btn-secondary" href="#contact">Request a Tenant Review</a>
+          <a class="btn btn-secondary" href="#contact">Request a Microsoft 365 Assessment</a>
         </aside>
       </div>
     </section>
@@ -444,25 +414,21 @@
             </p>
           </article>
           <article class="mini-card">
-            <h3>How long does migration take?</h3>
+            <h3>What should we plan before a migration?</h3>
             <p>
-              Under 50 users, roughly two to four weeks including planning, a test migration, and cutover. The mail move
-              itself often happens over a weekend; most of the time is preparation.
+              Inventory mailboxes, calendars, files and permissions. Identify dependencies, test a small sample and agree on how to verify the results before switching systems.
             </p>
           </article>
           <article class="mini-card">
-            <h3>Will we lose email during the move?</h3>
+            <h3>How can we check that mail transferred?</h3>
             <p>
-              A properly planned migration doesn't lose mail. Data is copied ahead of cutover and resynchronised before
-              the switch, and nothing is deleted from the source until you've confirmed it all arrived.
+              Compare source and destination mailbox counts, check sample messages and investigate exceptions. Keep a recovery option available until the results are verified.
             </p>
           </article>
           <article class="mini-card">
             <h3>Is Microsoft 365 secure by default?</h3>
             <p>
-              Secure enough to be usable, not secure enough to leave alone. Default tenants often allow legacy
-              authentication and unrestricted external sharing with no conditional access — which is where most M365
-              compromises start.
+              Microsoft 365 tenants created after October 2019 have security defaults enabled by default. When enabled, these defaults block legacy authentication. Check your tenant’s current settings and sign-in activity. If you use Conditional Access, verify which policies block legacy sign-ins.
             </p>
           </article>
           <article class="mini-card">
@@ -475,10 +441,9 @@
             </p>
           </article>
           <article class="mini-card">
-            <h3>Can you help with Teams and SharePoint?</h3>
+            <h3>Where should a team store shared documents?</h3>
             <p>
-              Yes, and doing it early saves work. Both sprawl fast when anyone can create sites, producing duplicate
-              document locations and oversharing. Retrofitting structure later costs far more.
+              A SharePoint library gives the team a shared location. Assign owners and use groups to manage access as people join or leave.
             </p>
           </article>
         </div>
@@ -502,7 +467,7 @@
           </article>
           <article class="card compact">
             <h3><a href="/backup-disaster-recovery-dallas/">Backup &amp; Disaster Recovery</a></h3>
-            <p>Independent backup options for email, OneDrive, SharePoint, and Teams data.</p>
+            <p>How to plan for data loss and verify that a restore works.</p>
           </article>
         </div>
       </div>
@@ -513,25 +478,24 @@
       <div class="container contact-grid">
         <div>
           <div class="section-head left">
-            <h2 id="contact-title">Get your tenant reviewed</h2>
+            <h2 id="contact-title">Request a Microsoft 365 Assessment</h2>
             <p class="section-sub">
-              Tell us what you're running. We'll look at configuration, security settings, and licence assignments, and
-              tell you what's worth changing — including when the answer is very little.
+              Tell us which app is affected, what you expected to happen and what you see instead. That helps us discuss the next step.
             </p>
           </div>
 
           <div class="contact-points">
             <div class="contact-point">
-              <strong>Configuration audit</strong>
-              <span>What's open that shouldn't be.</span>
+              <strong>OneDrive sync</strong>
+              <span>Does the file appear online?</span>
             </div>
             <div class="contact-point">
-              <strong>Licence check</strong>
-              <span>What you're paying for versus using.</span>
+              <strong>Sharing and access</strong>
+              <span>Who needs access to the file?</span>
             </div>
             <div class="contact-point">
-              <strong>Fast follow-up</strong>
-              <span>We respond within 1 business day.</span>
+              <strong>Sign-in issues</strong>
+              <span>Which accounts are affected?</span>
             </div>
           </div>
 
@@ -587,7 +551,8 @@
             <textarea id="message" name="message" rows="5" required placeholder="Migration, security review, licensing, Teams and SharePoint structure — what's the priority?"></textarea>
           </div>
 
-          <button class="btn btn-primary btn-block" type="submit">Request a Tenant Review</button>
+          <div class="h-captcha" data-captcha="true" data-theme="dark" data-expired-callback="onContactCaptchaExpired"></div>
+          <button class="btn btn-primary btn-block" type="submit">Request a Microsoft 365 Assessment</button>
 
           <p class="form-note">
             By submitting, you agree to be contacted about your request. We don't sell your information.
@@ -638,23 +603,8 @@
     </div>
   </footer>
 
-  <script>
-    const toggle = document.querySelector('.nav-toggle');
-    const menu = document.getElementById('nav-menu');
-    toggle?.addEventListener('click', () => {
-      const expanded = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!expanded));
-      menu.classList.toggle('open');
-    });
-
-    menu?.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        toggle.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('open');
-      });
-    });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site-navigation.js"></script>
+  <script src="/assets/contact-captcha.js"></script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
