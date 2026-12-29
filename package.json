@@ -1,0 +1,12 @@
+{
+  "name": "xentz-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node migration/build.js",
+    "test": "node --test migration/site.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

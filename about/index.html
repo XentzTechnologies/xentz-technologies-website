@@ -9,7 +9,7 @@
 
   <meta
     name="description"
-    content="Learn about Xentz Technologies, a Dallas–Fort Worth managed IT and cybersecurity company serving small businesses and remote teams nationwide."
+    content="Learn about Xentz Technologies LLC and its managed IT and cybersecurity services for small businesses across Dallas–Fort Worth."
   />
 
   <meta name="robots" content="index,follow" />
@@ -24,7 +24,7 @@
 
   <meta
     property="og:description"
-    content="Security-first managed IT and cybersecurity services for businesses across Dallas–Fort Worth and remote teams nationwide."
+    content="Learn about Xentz Technologies LLC and its managed IT and cybersecurity services for small businesses across Dallas–Fort Worth."
   />
 
   <meta property="og:type" content="website" />
@@ -52,19 +52,8 @@
   <link rel="stylesheet" href="/assets/styles.css">
 
   <!-- Google Analytics -->
+  <script src="/assets/analytics.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CBYN44WXGQ"></script>
-
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag('js', new Date());
-
-    gtag('config', 'G-CBYN44WXGQ');
-  </script>
 
   <!-- Favicons -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -94,19 +83,10 @@
     "legalName": "Xentz Technologies LLC",
     "url": "https://xentztechnologies.com/",
     "logo": "https://xentztechnologies.com/assets/logo.png",
-    "telephone": "",
+    "telephone": "+12149017882",
     "email": "info@xentztechnologies.com",
-    "description": "Xentz Technologies provides security-first managed IT services, cybersecurity, Microsoft 365 support, backup and disaster recovery, network management, and cloud solutions for small and mid-sized businesses across Dallas-Fort Worth and remote teams nationwide.",
-    "areaServed": [
-      {
-        "@type": "Place",
-        "name": "Dallas-Fort Worth, Texas"
-      },
-      {
-        "@type": "Country",
-        "name": "United States"
-      }
-    ]
+    "description": "Learn about Xentz Technologies LLC and its managed IT and cybersecurity services for small businesses across Dallas–Fort Worth.",
+    "areaServed": [{"@type":"City","name":"Dallas, TX"},{"@type":"City","name":"Plano, TX"},{"@type":"City","name":"Frisco, TX"},{"@type":"City","name":"Allen, TX"},{"@type":"City","name":"McKinney, TX"},{"@type":"City","name":"Richardson, TX"},{"@type":"City","name":"Fort Worth, TX"}]
   }
   </script>
 
@@ -208,7 +188,7 @@
             class="btn btn-primary btn-small"
             href="/#contact"
           >
-            Schedule a Free Consultation
+            Contact Xentz
           </a>
 
         </div>
@@ -258,7 +238,7 @@
               class="btn btn-primary"
               href="/#contact"
             >
-              Schedule a Free Consultation
+              Contact Xentz
             </a>
 
             <a
@@ -342,7 +322,7 @@
                   </div>
 
                   <div class="feature-desc">
-                    Local service with nationwide remote support.
+                    Local service across Dallas–Fort Worth.
                   </div>
 
                 </div>
@@ -397,9 +377,7 @@
             </h3>
 
             <p>
-              We focus on proactive monitoring, patching, maintenance,
-              and security so issues can be addressed before they become
-              major disruptions.
+              Regular patching and device checks help reduce the risk of disruptions.
             </p>
 
           </article>
@@ -426,7 +404,7 @@
             </h3>
 
             <p>
-              We provide clear communication, documented work, and
+              We value clear communication and
               practical recommendations without unnecessary technical
               jargon.
             </p>
@@ -474,7 +452,7 @@
             </h3>
 
             <p>
-              Help desk support, device management, patching, monitoring,
+              Help desk support, device management, patching,
               documentation, and day-to-day technology management.
             </p>
 
@@ -523,7 +501,7 @@
 
             <p>
               Microsoft 365 configuration, identity management,
-              collaboration security, migration, and ongoing support.
+              collaboration security and ongoing support.
             </p>
 
           </article>
@@ -538,8 +516,7 @@
             </h3>
 
             <p>
-              Firewalls, switching, secure Wi-Fi, VPNs, infrastructure
-              monitoring, and network reliability.
+              Firewalls, switching, secure Wi-Fi, VPNs, network documentation and reliability.
             </p>
 
           </article>
@@ -664,13 +641,11 @@
         <div class="section-head left">
 
           <h2 id="service-area-title">
-            Dallas–Fort Worth IT Support with Nationwide Remote Service
+            Dallas–Fort Worth IT Support
           </h2>
 
           <p class="section-sub">
-            Xentz Technologies serves businesses throughout the
-            Dallas–Fort Worth area while providing secure remote IT support
-            to organizations across the United States.
+            Xentz Technologies serves businesses in Dallas, Plano, Frisco, Allen, McKinney, Richardson and Fort Worth.
           </p>
 
         </div>
@@ -789,7 +764,7 @@
             class="btn btn-primary"
             href="/#contact"
           >
-            Schedule a Free Consultation
+            Contact Xentz
           </a>
 
           <a
@@ -939,52 +914,7 @@
   </footer>
 
 
-  <script>
-
-    // Mobile navigation
-    const toggle =
-      document.querySelector('.nav-toggle');
-
-    const menu =
-      document.getElementById('nav-menu');
-
-
-    toggle?.addEventListener('click', () => {
-
-      const expanded =
-        toggle.getAttribute('aria-expanded') === 'true';
-
-      toggle.setAttribute(
-        'aria-expanded',
-        String(!expanded)
-      );
-
-      menu.classList.toggle('open');
-
-    });
-
-
-    menu?.querySelectorAll('a').forEach(a => {
-
-      a.addEventListener('click', () => {
-
-        toggle.setAttribute(
-          'aria-expanded',
-          'false'
-        );
-
-        menu.classList.remove('open');
-
-      });
-
-    });
-
-
-    // Footer year
-    document.getElementById('year').textContent =
-      new Date().getFullYear();
-
-  </script>
+  <script src="/assets/site-navigation.js"></script>
 
 </body>
 

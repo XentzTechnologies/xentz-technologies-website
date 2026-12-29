@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Network Management Dallas | Firewall, Wi-Fi, VLAN & VPN</title>
-  <meta name="description" content="Network management in Dallas–Fort Worth, including firewall management, business Wi-Fi, VLAN segmentation, VPN, switching, and infrastructure monitoring.">
+  <meta name="description" content="Network management in Dallas–Fort Worth, including firewall management, business Wi-Fi, VLAN segmentation, VPN, switching and network documentation.">
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://xentztechnologies.com/network-management-dallas/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Network Management Dallas | Firewall, Wi-Fi, VLAN & VPN" />
-  <meta property="og:description" content="Firewall management, business Wi-Fi, VLAN segmentation, VPN, switching, and infrastructure monitoring for Dallas–Fort Worth businesses." />
+  <meta property="og:description" content="Network management in Dallas–Fort Worth, including firewall management, business Wi-Fi, VLAN segmentation, VPN, switching and network documentation." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xentztechnologies.com/network-management-dallas/" />
 
@@ -22,13 +22,8 @@
   <link rel="stylesheet" href="/assets/styles.css">
 
   <!-- Google tag (gtag.js) -->
+  <script src="/assets/analytics.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CBYN44WXGQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CBYN44WXGQ');
-  </script>
 
   <!-- Favicon -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -43,17 +38,14 @@
     "@type": "Service",
     "@id": "https://xentztechnologies.com/network-management-dallas/#service",
     "name": "Network and Infrastructure Management",
-    "serviceType": "Network Management, Firewall Management and Infrastructure Support",
+    "serviceType": "Network Management and Firewall Management",
     "url": "https://xentztechnologies.com/network-management-dallas/",
-    "description": "Network management for small and mid-sized businesses in Dallas–Fort Worth, including firewall management, business Wi-Fi, VLAN segmentation, VPN and remote access, switching, and infrastructure monitoring.",
-    "areaServed": [
-      { "@type": "City", "name": "Dallas, TX" },
-      { "@type": "Country", "name": "United States" }
-    ],
+    "description": "Network management in Dallas–Fort Worth, including firewall management, business Wi-Fi, VLAN segmentation, VPN, switching and network documentation.",
+    "areaServed": [{"@type":"City","name":"Dallas, TX"},{"@type":"City","name":"Plano, TX"},{"@type":"City","name":"Frisco, TX"},{"@type":"City","name":"Allen, TX"},{"@type":"City","name":"McKinney, TX"},{"@type":"City","name":"Richardson, TX"},{"@type":"City","name":"Fort Worth, TX"}],
     "provider": {
       "@type": "Organization",
       "@id": "https://xentztechnologies.com/#organization",
-      "name": "Xentz Technologies",
+      "name": "Xentz Technologies LLC",
       "url": "https://xentztechnologies.com"
     }
   }
@@ -79,34 +71,34 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Our Wi-Fi keeps dropping. Is that the internet connection?",
+        "name": "Our Wi-Fi keeps dropping. Is that the internet?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Usually not. Most Wi-Fi complaints in offices come from coverage and capacity rather than the internet line: too few access points, consumer equipment handling more devices than it was built for, or channel interference from neighbouring businesses. A site survey identifies which it is before anyone spends money."
+          "text": "Compare wired and wireless connections. If only Wi-Fi drops, check coverage, capacity and interference. If both drop, check the uplink and internet connection."
         }
       },
       {
         "@type": "Question",
-        "name": "Do we need business-grade equipment or is consumer gear fine?",
+        "name": "Do we need business-grade equipment?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Consumer equipment works until it doesn't. It typically lacks VLAN support for separating guest traffic, has no central management across multiple units, and receives security updates for a short period. For under ten people in one room it may be adequate; beyond that the failures become expensive in staff time."
+          "text": "Consumer gear works until it doesn't. It usually lacks VLAN support, central management, and long-term security updates. Under ten people in one room it may be fine; beyond that the failures get expensive in staff time."
         }
       },
       {
         "@type": "Question",
-        "name": "Should guest Wi-Fi be separate from our business network?",
+        "name": "Should guest Wi-Fi be separate?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, always. Guest devices are unmanaged and may be compromised. On a shared network they can reach your servers, printers, and workstations. Separating them is straightforward on business equipment and is one of the highest-value network changes available."
+          "text": "Always. Guest devices are unmanaged and may be compromised. On a shared network they can reach your servers, printers, and workstations. Separating them is one of the highest-value changes available."
         }
       },
       {
         "@type": "Question",
-        "name": "Is a VPN still the right way to give remote access?",
+        "name": "Is a VPN still the right approach?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on what people need to reach. If your applications are cloud-based, a full VPN may be unnecessary and adds friction. If staff need file shares or line-of-business software hosted in your office, controlled remote access is still required. Exposing remote desktop directly to the internet is never the answer."
+          "text": "Depends what people need to reach. Cloud-based applications may not need one. File shares or software hosted in your office still require controlled access — but never remote desktop exposed to the internet."
         }
       },
       {
@@ -114,7 +106,7 @@
         "name": "How often should firewalls be reviewed?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "At least annually, and after any significant change. Firewall rules accumulate over years as temporary exceptions get added and never removed. Reviewing them usually reveals open ports serving systems that were decommissioned long ago."
+          "text": "At least annually, and after any significant change. Rules accumulate as temporary exceptions that never get removed, and reviews routinely find ports open to systems decommissioned years ago."
         }
       },
       {
@@ -122,7 +114,7 @@
         "name": "Do we still need on-site infrastructure?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Less than most businesses assume, but rarely none. Even fully cloud-based companies need reliable connectivity, a firewall, and Wi-Fi. The question is whether the servers you are still maintaining are earning their cost, and often the honest answer is no."
+          "text": "Less than most assume, but rarely none — you still need connectivity, a firewall, and Wi-Fi. The real question is whether the servers you're still maintaining are earning their cost."
         }
       }
     ]
@@ -158,7 +150,7 @@
           <a href="/#industries">Who We Serve</a>
           <a href="#contact">Contact</a>
           <a class="nav-phone" href="tel:+12149017882">‪(214) 901-7882‬</a>
-          <a class="btn btn-primary btn-small" href="#contact">Schedule a Free Consultation</a>
+          <a class="btn btn-primary btn-small" href="#contact">Contact Xentz</a>
         </div>
       </nav>
     </div>
@@ -172,8 +164,7 @@
         <p class="eyebrow"><a href="/">Home</a> &rsaquo; Network &amp; Infrastructure Management</p>
         <h1 id="hero-title">Network &amp; Infrastructure Management in Dallas, TX</h1>
         <p class="hero-subtitle">
-          Network management for Dallas–Fort Worth businesses, including firewall management, business Wi-Fi,
-          VLAN segmentation, switching, VPN and secure remote access, and infrastructure monitoring.
+          Network management for Dallas–Fort Worth businesses, including firewall management, business Wi-Fi, VLAN segmentation, switching, secure remote access and network documentation.
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#contact">Request a Network Review</a>
@@ -199,9 +190,7 @@
           added one exception at a time over six years.
         </p>
         <p>
-          Our work is turning that into something documented and deliberate: equipment appropriate to your size,
-          separated traffic, controlled remote access, and monitoring that tells you a switch is failing before your
-          staff do.
+          A network diagram and a current device inventory help you trace a fault and decide which equipment needs attention.
         </p>
       </div>
     </section>
@@ -212,7 +201,7 @@
         <div class="section-head">
           <h2 id="cover-title">What we cover</h2>
           <p class="section-sub">
-            Design, configuration, and ongoing management of the infrastructure everything else depends on.
+            Start with the connections your team depends on and the access each device needs.
           </p>
         </div>
 
@@ -228,8 +217,7 @@
           <article class="service-card">
             <h3>Business Wi-Fi &amp; Wireless</h3>
             <p>
-              Coverage planned for your actual floor space and device count, with guest traffic separated from business
-              systems. Most Wi-Fi complaints are design problems, not bandwidth problems.
+              Check coverage, interference and device load before adding access points. Separate guest traffic from business systems.
             </p>
           </article>
 
@@ -250,18 +238,16 @@
           </article>
 
           <article class="service-card">
-            <h3>Managed Switching &amp; Cabling</h3>
+            <h3>Switches and connections</h3>
             <p>
-              Managed switches sized for your needs, with a documented map of what's connected where. Untangling an
-              undocumented rack during an outage costs hours you don't have.
+              Map switch ports, uplinks and connected devices so you can trace a connection during an outage.
             </p>
           </article>
 
           <article class="service-card">
             <h3>Network &amp; Infrastructure Monitoring</h3>
             <p>
-              Alerting on device failures, saturated links, and connectivity loss — so problems are addressed before
-              someone walks over to complain about the internet.
+              If a switch fails, an alert can identify the affected device. An escalation plan tells staff who should check power, uplinks and affected users.
             </p>
           </article>
         </div>
@@ -276,18 +262,11 @@
         </div>
 
         <p>
-          A business firewall should do more than block obvious threats. It should be
-          actively managed, documented, updated, and reviewed as your network changes.
-          Xentz Technologies provides firewall management for businesses across
-          Dallas–Fort Worth, helping keep network access controlled without creating
-          unnecessary disruption for employees or remote users.
+          Review firewall rules as your network changes. Identify the owner and purpose of each exception, especially rules that grant access from outside the office.
         </p>
 
         <p>
-          We review firewall rules, remove outdated exceptions, manage firmware and
-          security updates, configure secure VPN access, support network segmentation,
-          and monitor for connectivity or configuration issues. The goal is to reduce
-          unnecessary exposure while keeping your network reliable and easy to support.
+          Check firmware versions, VPN access and segmentation. Remove obsolete exceptions after confirming which applications still depend on them.
         </p>
 
         <ul class="checklist">
@@ -296,7 +275,7 @@
           <li>VPN and secure remote-access configuration</li>
           <li>VLAN and network segmentation support</li>
           <li>Port and service exposure reviews</li>
-          <li>Ongoing firewall monitoring and documentation</li>
+          <li>Firewall rule ownership and documentation</li>
         </ul>
 
         <p>
@@ -313,8 +292,7 @@
         <div class="section-head left">
           <h2 id="network-services-title">Network Management Services for Dallas–Fort Worth Businesses</h2>
           <p class="section-sub">
-            Ongoing support for the network components that keep your business connected — from Wi-Fi and VLANs
-            to switching, VPN access, monitoring, and documentation.
+            Use these checks to narrow down a network problem before replacing equipment.
           </p>
         </div>
 
@@ -322,42 +300,35 @@
           <article class="mini-card">
             <h3>Business Wi-Fi &amp; Wireless Network Support</h3>
             <p>
-              We help improve coverage, capacity, roaming, and reliability across business spaces by reviewing access-point
-              placement, channel use, device load, and guest-network design. Recommendations are based on the environment,
-              not simply on adding more hardware.
+              If calls drop in one room, compare signal strength and channel use there with nearby rooms. Check whether wired devices have the same problem.
             </p>
           </article>
 
           <article class="mini-card">
             <h3>VLAN &amp; Network Segmentation</h3>
             <p>
-              VLANs help separate staff devices, servers, guest traffic, printers, cameras, and other equipment so every
-              device does not share the same trust boundary. We help design and document segmentation that improves security
-              without making the network difficult to support.
+              Separate guest traffic, staff devices and equipment such as cameras with VLANs. Check the rules that control traffic between segments.
             </p>
           </article>
 
           <article class="mini-card">
             <h3>VPN &amp; Secure Remote Access</h3>
             <p>
-              Remote access should expose only what employees actually need. We help configure secure VPN access and review
-              existing remote-access paths so internet-facing services and overly broad access are reduced wherever possible.
+              Limit remote access to the applications employees need. Review who can connect, how they authenticate and which systems they can reach.
             </p>
           </article>
 
           <article class="mini-card">
-            <h3>Managed Switching &amp; Network Infrastructure</h3>
+            <h3>Device inventory</h3>
             <p>
-              Managed switches provide visibility and control over connected devices, VLANs, uplinks, and network changes.
-              We help with configuration, documentation, equipment review, and troubleshooting across the switching layer.
+              Record each device’s model, location, owner, firmware version and configuration backup location.
             </p>
           </article>
 
           <article class="mini-card">
-            <h3>Network Monitoring &amp; Documentation</h3>
+            <h3>Network diagrams and alert routing</h3>
             <p>
-              We monitor for connectivity loss, device failures, and other infrastructure issues while keeping network
-              diagrams, device inventories, and configuration notes current so troubleshooting does not start from zero.
+              Show how access points, switches and firewalls connect. Note which alerts need escalation and who receives them.
             </p>
           </article>
 
@@ -376,9 +347,9 @@
     <section class="section" aria-labelledby="findings-title">
       <div class="container">
         <div class="section-head left">
-          <h2 id="findings-title">What we usually find</h2>
+          <h2 id="findings-title">Common network gaps</h2>
           <p class="section-sub">
-            Four patterns that show up in most unmanaged networks. None are exotic; all of them matter.
+            Look for these issues when troubleshooting or planning an office change.
           </p>
         </div>
 
@@ -407,8 +378,7 @@
           <article class="mini-card">
             <h3>No documentation</h3>
             <p>
-              No diagram, no record of what's plugged in where, no list of device passwords. Every troubleshooting
-              session starts with rediscovering the network from scratch.
+              A missing diagram or port map makes it harder to identify affected devices. Store credentials separately in a secure password manager.
             </p>
           </article>
         </div>
@@ -420,18 +390,16 @@
       <div class="container why-grid">
         <div>
           <div class="section-head left">
-            <h2 id="honest-title">When you don't need us for this</h2>
+            <h2 id="honest-title">When a small change may be enough</h2>
             <p class="section-sub">
               Network work is easy to oversell. A few situations where the honest answer is to spend less.
             </p>
           </div>
           <p>
-            If you're a small team in a single room, fully cloud-based, with no on-site servers, a good business-grade
-            router and access point may be genuinely sufficient. We'll tell you that.
+            A small team in a single room may only need a business-grade router and access point.
           </p>
           <p>
-            If your Wi-Fi problem is one dead spot, that's often one access point rather than a network redesign. We'd
-            rather do the small fix and be there when you actually grow.
+            For a single dead spot, check placement and interference before considering a network redesign.
           </p>
           <p>
             And if you're being told you need a network refresh without anyone doing a site survey first, get a second
@@ -465,9 +433,7 @@
           <article class="mini-card">
             <h3>Our Wi-Fi keeps dropping. Is that the internet?</h3>
             <p>
-              Usually not. Most office Wi-Fi complaints come from coverage and capacity — too few access points,
-              consumer gear handling more devices than it was built for, or interference from neighbouring businesses.
-              A site survey tells you which before anyone spends money.
+              Compare wired and wireless connections. If only Wi-Fi drops, check coverage, capacity and interference. If both drop, check the uplink and internet connection.
             </p>
           </article>
           <article class="mini-card">
@@ -519,7 +485,7 @@
         <div class="grid-3">
           <article class="card compact">
             <h3><a href="/managed-it-services-dallas/">Managed IT Services</a></h3>
-            <p>Ongoing support and monitoring across your whole environment, network included.</p>
+            <p>Day-to-day IT support for employees and devices.</p>
           </article>
           <article class="card compact">
             <h3><a href="/cybersecurity-services-dallas/">Cybersecurity &amp; Threat Protection</a></h3>
@@ -540,23 +506,22 @@
           <div class="section-head left">
             <h2 id="contact-title">Get your network reviewed</h2>
             <p class="section-sub">
-              Tell us what you're running and what's frustrating people. We'll tell you what's worth fixing and what
-              isn't — including when the answer is a single access point rather than a project.
+              Tell us where the problem occurs, which devices are affected and what changed recently. That helps us discuss the next step.
             </p>
           </div>
 
           <div class="contact-points">
             <div class="contact-point">
-              <strong>Measured, not guessed</strong>
-              <span>Site survey before recommendations.</span>
+              <strong>Wi-Fi coverage</strong>
+              <span>Which rooms lose connectivity?</span>
             </div>
             <div class="contact-point">
-              <strong>Documented</strong>
-              <span>You get a diagram and inventory you keep.</span>
+              <strong>Network changes</strong>
+              <span>What equipment has changed?</span>
             </div>
             <div class="contact-point">
-              <strong>Fast follow-up</strong>
-              <span>We respond within 1 business day.</span>
+              <strong>Remote access</strong>
+              <span>Which systems do staff need to reach?</span>
             </div>
           </div>
 
@@ -611,6 +576,7 @@
             <textarea id="message" name="message" rows="5" required placeholder="How many people, how many locations, and what's going wrong?"></textarea>
           </div>
 
+          <div class="h-captcha" data-captcha="true" data-theme="dark" data-expired-callback="onContactCaptchaExpired"></div>
           <button class="btn btn-primary btn-block" type="submit">Request a Network Review</button>
 
           <p class="form-note">
@@ -663,23 +629,8 @@
     </div>
   </footer>
 
-  <script>
-    const toggle = document.querySelector('.nav-toggle');
-    const menu = document.getElementById('nav-menu');
-    toggle?.addEventListener('click', () => {
-      const expanded = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!expanded));
-      menu.classList.toggle('open');
-    });
-
-    menu?.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        toggle.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('open');
-      });
-    });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/site-navigation.js"></script>
+  <script src="/assets/contact-captcha.js"></script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
