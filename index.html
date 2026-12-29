@@ -544,7 +544,7 @@
 </div>
 <input type="checkbox" name="botcheck" style="display: none;">
 <div class="form-row">
-  <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+  <div class="h-captcha" data-captcha="true" data-theme="dark" data-expired-callback="onContactCaptchaExpired"></div>
 </div>
 <button class="btn btn-primary btn-block" type="submit">
             Request a Consultation
@@ -623,17 +623,7 @@
     // Footer year
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <script src="/assets/contact-captcha.js"></script>
   <script src="https://web3forms.com/client/script.js" async defer></script>
-  <script>
-    document.querySelectorAll('form[action*="web3forms"]').forEach(function (form) {
-      form.addEventListener('submit', function (e) {
-        var r = form.querySelector('textarea[name="h-captcha-response"]');
-        if (!r || !r.value) {
-          e.preventDefault();
-          alert('Please check "I am human" before submitting.');
-        }
-      });
-    });
-  </script>
 </body>
-</html> 
+</html>
