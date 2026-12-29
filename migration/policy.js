@@ -1,7 +1,6 @@
 export const hashes = [
   "qEqizzeSruK6tp/aiSLfffQ5IcqEmUcdG03t6KA2tsA=",
-  "Lg8I4+ur4aobrPBC7dmyPl05/byu+VyIfiVtTfy0cCM=",
-  "3r4gfKrdP0BuwTWuPMkWCM9Ddw06yElAxPOXxpIALew="
+  "Lg8I4+ur4aobrPBC7dmyPl05/byu+VyIfiVtTfy0cCM="
 ];
 
 const captcha = "https://hcaptcha.com https://*.hcaptcha.com";

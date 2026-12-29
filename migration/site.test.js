@@ -1,8 +1,52 @@
 import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import test from "node:test";
+import { runInNewContext } from "node:vm";
 import { files, pages, previewFiles } from "./files.js";
 import worker from "./worker.js";
+
+test("all contact forms block missing, blank and expired hCaptcha responses", async () => {
+  const script = await readFile("dist/assets/contact-captcha.js", "utf8");
+  let formCount = 0;
+  for (const page of pages) {
+    const html = await readFile("dist/" + page, "utf8");
+    if (!html.includes("<form")) continue;
+    formCount++;
+    assert.match(html, /data-expired-callback="onContactCaptchaExpired"/, page);
+    assert.match(html, /<script src="\/assets\/contact-captcha\.js"><\/script>/, page);
+    assert.match(html, /action="https:\/\/api\.web3forms\.com\/submit"/, page);
+
+    let token;
+    let submit;
+    const form = {
+      querySelector: () => token,
+      addEventListener(event, handler) {
+        assert.equal(event, "submit");
+        submit = handler;
+      }
+    };
+    const window = {};
+    runInNewContext(script, { window, document: { querySelector: () => form }, alert() {} });
+    function blocked() {
+      let prevented = false;
+      submit({ preventDefault() { prevented = true; } });
+      return prevented;
+    }
+    assert.ok(blocked(), page);
+    for (const value of ["", " \t\n"]) {
+      token = { value };
+      assert.ok(blocked(), page);
+    }
+    token.value = "test-response";
+    assert.equal(blocked(), false, page);
+    window.onContactCaptchaExpired();
+    assert.equal(token.value, "", page);
+    assert.ok(blocked(), page);
+    token.value = "fresh-response";
+    assert.equal(blocked(), false, page);
+  }
+  assert.equal(formCount, 7);
+});
 
 for (const preview of [false, true]) {
   const directory = preview ? "preview-dist" : "dist";
