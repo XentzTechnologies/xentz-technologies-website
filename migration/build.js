@@ -6,6 +6,9 @@ import { hashes } from "./policy.js";
 
 function previewHtml(html) {
   const result = html
+    // Cloudflare Access requires the session cookie even for a same-origin manifest.
+    .replace(/(<link (?:rel="manifest" href="\/site\.webmanifest"|href="\/site\.webmanifest" rel="manifest"))(\/?>)/g,
+      '$1 crossorigin="use-credentials"$2')
     .replace(/(<a\b[^>]*\bhref=")https:\/\/xentztechnologies\.com\//gi, "$1/")
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, script =>
       script.startsWith('<script src="/assets/site-navigation.js">') ||

@@ -53,6 +53,11 @@ for (const preview of [false, true]) {
       const body = Buffer.from(await response.arrayBuffer());
       if (!preview) assert.deepEqual(body, await readFile(file));
       if (preview && pages.includes(file)) {
+        const source = await readFile(file, "utf8");
+        const manifests = source.match(/<link\b[^>]*rel="manifest"[^>]*>/g) ?? [];
+        const previewManifests = body.toString().match(/<link\b[^>]*rel="manifest"[^>]*>/g) ?? [];
+        assert.deepEqual(previewManifests, manifests.map(tag =>
+          tag.replace(/\/?>$/, ' crossorigin="use-credentials"$&')), file);
         assert.doesNotMatch(body.toString(), /<form\b|web3forms|googletagmanager|gtag\(|dataLayer|G-CBYN44WXGQ|<a\b[^>]*href="https:\/\/xentztechnologies.com/i);
       }
     }
@@ -70,6 +75,11 @@ for (const preview of [false, true]) {
       if (path === "/thank-you.html") {
         assert.match(html, /noindex, nofollow/);
         assert.equal(await (await request("/thank-you")).text(), html);
+        const icons = [...html.matchAll(/<link rel="(?:icon|apple-touch-icon)"[^>]*href="([^"]+)"/g)];
+        assert.equal(icons.length, 4);
+        for (const [, icon] of icons) {
+          assert.equal((await request(icon)).status, 200, icon);
+        }
       } else {
         assert.ok(html.includes("https://xentztechnologies.com" + path));
         if (path !== "/") {
